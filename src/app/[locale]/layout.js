@@ -1,7 +1,8 @@
 import "@/layouts/globals.css";
-export default function RootLayout({ children }) {
+export default function RootLayout({ children, params }) {
+  const { locale } = params;
   return (
-    <html lang="en">
+    <html lang={locale}>
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
